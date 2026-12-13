@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "rows": 30000,
+  "interested_rate": 0.1226,
+  "chosen": "Random Forest",
+  "tolerance": 0.002,
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "best_params": {
+        "C": 0.1
+      },
+      "cv_auc": 0.8349720264737829,
+      "train_auc": 0.8353144410656412,
+      "test_accuracy": 0.8773333333333333,
+      "top_accuracy": 0.7958333333333333,
+      "top_precision": 0.3351314902225219,
+      "top_recall": 0.6752717391304348,
+      "top_f1": 0.4479495268138801,
+      "test_auc": 0.8452617554017445
+    },
+    {
+      "model": "Decision Tree",
+      "best_params": {
+        "max_depth": 8,
+        "min_samples_leaf": 100
+      },
+      "cv_auc": 0.8370449591965133,
+      "train_auc": 0.8500150784718019,
+      "test_accuracy": 0.8773333333333333,
+      "top_accuracy": 0.7725,
+      "top_precision": 0.3174695298897272,
+      "top_recall": 0.7432065217391305,
+      "top_f1": 0.44489629930866204,
+      "test_auc": 0.8472240433378485
+    },
+    {
+      "model": "Random Forest",
+      "best_params": {
+        "max_depth": 6,
+        "min_samples_leaf": 20
+      },
+      "cv_auc": 0.8430540338344494,
+      "train_auc": 0.8563988672694439,
+      "test_accuracy": 0.8773333333333333,
+      "top_accuracy": 0.7978333333333333,
+      "top_precision": 0.3402545210984595,
+      "top_recall": 0.6902173913043478,
+      "top_f1": 0.45580978017048,
+      "test_auc": 0.8487354115732786
+    },
+    {
+      "model": "SVM (RBF)",
+      "best_params": {
+        "C": 2,
+        "gamma": "scale"
+      },
+      "cv_auc": 0.7548487726421835,
+      "train_auc": 0.770004249759889,
+      "test_accuracy": 0.8773333333333333,
+      "top_accuracy": 0.699,
+      "top_precision": 0.15349740932642486,
+      "top_recall": 0.3220108695652174,
+      "top_f1": 0.20789473684210527,
+      "test_auc": 0.6755076524712569
+    },
+    {
+      "model": "Gradient Boosting",
+      "best_params": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 100
+      },
+      "cv_auc": 0.8437968141444084,
+      "train_auc": 0.8496185995618172,
+      "test_accuracy": 0.8773333333333333,
+      "top_accuracy": 0.7871666666666667,
+      "top_precision": 0.32933753943217664,
+      "top_recall": 0.7092391304347826,
+      "top_f1": 0.44980611805256354,
+      "test_auc": 0.8525696486388263
+    }
+  ],
+  "final": {
+    "default_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.8773333333333333,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confusion_matrix": [
+        [
+          5264,
+          0
+        ],
+        [
+          736,
+          0
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.8773333333333333,
+          "recall": 1.0,
+          "f1-score": 0.9346590909090909,
+          "support": 5264.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 736.0
+        },
+        "accuracy": 0.8773333333333333,
+        "macro avg": {
+          "precision": 0.43866666666666665,
+          "recall": 0.5,
+          "f1-score": 0.46732954545454547,
+          "support": 6000.0
+        },
+        "weighted avg": {
+          "precision": 0.7697137777777777,
+          "recall": 0.8773333333333333,
+          "f1-score": 0.8200075757575759,
+          "support": 6000.0
+        }
+      }
+    },
+    "tuned": {
+      "threshold": 0.24,
+      "accuracy": 0.7706666666666667,
+      "precision": 0.3187995469988675,
+      "recall": 0.7649456521739131,
+      "f1": 0.45003996802557955,
+      "confusion_matrix": [
+        [
+          4061,
+          1203
+        ],
+        [
+          173,
+          563
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.959140292867265,
+          "recall": 0.771466565349544,
+          "f1-score": 0.8551273952411034,
+          "support": 5264.0
+        },
+        "1": {
+          "precision": 0.3187995469988675,
+          "recall": 0.7649456521739131,
+          "f1-score": 0.45003996802557955,
+          "support": 736.0
+        },
+        "accuracy": 0.7706666666666667,
+        "macro avg": {
+          "precision": 0.6389699199330663,
+          "recall": 0.7682061087617286,
+          "f1-score": 0.6525836816333415,
+          "support": 6000.0
+        },
+        "weighted avg": {
+          "precision": 0.8805918280407415,
+          "recall": 0.7706666666666667,
+          "f1-score": 0.8054366708359991,
+          "support": 6000.0
+        }
+      }
+    },
+    "auc": 0.8487354115732786,
+    "baseline_accuracy": 0.8773333333333333
+  },
+  "importance": [
+    {
+      "feature": "Already has vehicle insurance",
+      "auc_drop": 0.08228425028082446,
+      "std": 0.004157924433526746
+    },
+    {
+      "feature": "Past vehicle damage",
+      "auc_drop": 0.07412146801077028,
+      "std": 0.004370691907298072
+    },
+    {
+      "feature": "Age",
+      "auc_drop": 0.052379162812210736,
+      "std": 0.0032736566476739494
+    },
+    {
+      "feature": "Vehicle age",
+      "auc_drop": 0.017100800556693406,
+      "std": 0.0013878105618864995
+    },
+    {
+      "feature": "Gender",
+      "auc_drop": 0.0005830466581867144,
+      "std": 0.000262052809795538
+    },
+    {
+      "feature": "Annual premium",
+      "auc_drop": 0.0004528555322451222,
+      "std": 0.0008928987834557984
+    }
+  ],
+  "bands": {
+    "low": {
+      "share": 0.4781666666666667,
+      "actual_rate": 0.003485535029627048
+    },
+    "medium": {
+      "share": 0.231,
+      "actual_rate": 0.12121212121212122
+    },
+    "high": {
+      "share": 0.29083333333333333,
+      "actual_rate": 0.3197707736389685
+    }
+  },
+  "band_cuts": [
+    0.05,
+    0.25
+  ],
+  "source": {
+    "rows": 381109,
+    "duplicates_removed": 269,
+    "sample_rows": 30000
+  },
+  "eda": {
+    "rows": 30000,
+    "interested_rate": 0.1226,
+    "age_mean": {
+      "0": 38.14881088063217,
+      "1": 43.47226753670473
+    },
+    "premium_median": {
+      "0": 31569.5,
+      "1": 33125.0
+    },
+    "rate_by": {
+      "gender": {
+        "Female": 0.10497922286214187,
+        "Male": 0.13744395995823866
+      },
+      "vehicle_age": {
+        "1-2 Year": 0.17509059698645812,
+        "< 1 Year": 0.04200969454489498,
+        "> 2 Years": 0.2967032967032967
+      },
+      "vehicle_damage": {
+        "No": 0.005158437730287398,
+        "Yes": 0.23890400053075034
+      },
+      "previously_insured": {
+        "No": 0.22684239836643771,
+        "Yes": 0.0008671146759158899
+      },
+      "age_band": {
+        "(19, 29]": 0.03905354511216637,
+        "(29, 39]": 0.2015650936684847,
+        "(39, 49]": 0.2177182085648905,
+        "(49, 59]": 0.1732570239334027,
+        "(59, 100]": 0.09786526199057388
+      }
+    }
+  },
+  "feature_stats": {
+    "age": {
+      "min": 20.0,
+      "max": 85.0,
+      "median": 36.0,
+      "p01": 20.0,
+      "p99": 77.0
+    },
+    "annual_premium": {
+      "min": 2630.0,
+      "max": 336395.0,
+      "median": 31728.5,
+      "p01": 2630.0,
+      "p99": 73221.0
+    }
+  }
+}
